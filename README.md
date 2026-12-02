@@ -1,6 +1,8 @@
-# Code implementation of VISTA
+# VISTA
 
+Official implementation of the AAAI 2027 paper **Hypergraph Few-Shot Learning with Vertex-Hyperedge Incidence Diagnosis and Risk-Conditioned Propagation**.
 
+Renchu Guan, Kai Zhang, Yongrui Huang, Haoye Ma, Wei Pang, Fausto Giunchiglia, Xiaosong Han, Xiaoyue Feng, Yonghao Liu
 
 This repository is the official implementation of **VISTA** for few-shot hypergraph node classification. VISTA combines **Incidence-Risk Diagnosis (IRD)** and **Credibility-Mass Repair (CMR)** training branch.
 
@@ -82,3 +84,20 @@ python main.py
 | `--split_dir`                      | Directory used to save and load train/validation/test splits. | `<data_dir>/splits` |
 | `--output`                         | Directory used to save evaluation results.                   | `results`           |
 | `--tag`                            | Optional suffix added to result filenames.                   | empty               |
+
+## Citation
+
+If you find this code useful, please cite our paper:
+
+```bibtex
+@inproceedings{guan2027vista,
+  title     = {Hypergraph Few-Shot Learning with Vertex-Hyperedge Incidence Diagnosis and Risk-Conditioned Propagation},
+  author    = {Guan, Renchu and Zhang, Kai and Huang, Yongrui and Ma, Haoye and Pang, Wei and Giunchiglia, Fausto and Han, Xiaosong and Feng, Xiaoyue and Liu, Yonghao},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}
+```
+
+## License
+
+This project is released under the [MIT License](LICENSE).
